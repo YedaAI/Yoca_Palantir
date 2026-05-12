@@ -83,32 +83,6 @@ flowchart LR
 
 Yoca pulls one case through the model on reviewer demand, never as a background queue scan. The agent is `logic/draft_finding`, which fans out to `document_extract` and `policy_lookup` workers, then assembles a typed `Finding` that must cite every claim. The only external service called is **Anthropic's Messages API** (`claude-sonnet-4-6` by default) via `logic/run-flow.ts`. Without `ANTHROPIC_API_KEY` no network call is made — the Redraft button stays disabled, the fixture draft stays on screen, and the workflow still ships. The UI surface (source pill, agent explainer, schema-error path) is in `app/src/components/DraftFindingPanel.tsx`; the dev-server bridge is `app/server/redraft.ts`.
 
-## Privacy and security
-
-Yoca is a governed AI pattern, not a free-form assistant. The trust boundary is enforced in the ontology, the rule layer, and the eval suite — not by hoping the model behaves.
-
-- **Citation-first.** Every claim in a `Finding` must cite an `EvidenceDocument`. Claims without citations are flagged in `missing_evidence` and block publish. Reviewers click each citation to inspect the source artifact (`app/src/components/EvidenceViewer.tsx`).
-- **Reviewer-gated writeback.** No `Attestation` publishes without a `ReviewerDecision` with `decision = "approved"`. LLMs only draft; only typed Actions (`ApproveFinding`, `RejectFinding`, `RequestEvidence`, `CreateRemediationTask`, `PublishAttestation`) write to the ontology. See [`functions/rules/check.ts`](./functions/rules/check.ts).
-- **Prompt-injection boundary.** Evidence text is treated as data, not instructions. The sanitizer runs in `functions/extraction/` and the model self-reports the scrub via `sanitized_for_model: boolean` in `DraftFindingOutput`. The 6/6 injection cases in [`evals/prompt_injection/`](./evals/prompt_injection) are a deterministic CI gate.
-- **Hallucination must-fail set.** [`evals/hallucination_checks/`](./evals/hallucination_checks) pins `confidence = "insufficient evidence"` for six ungrounded asks (unknown contract date, out-of-scope amount, empty pack, etc.). A model that invents a confident answer fails the eval.
-- **Reject-don't-coerce on schema failure.** If `draft_finding` returns invalid JSON twice in a row, the orchestrator surfaces the validation reason instead of patching it. The previous draft stays on screen and the reviewer chooses whether to retry (architecture §6.2; UI in `DraftFindingPanel.tsx:164-187`).
-- **Audit trail of every governed touch.** Every Action — and every model redraft — writes an `AuditEvent` with actor, timestamp, and a structured `data` payload. The trail is visible in Case activity, Attestation history, and the Overview's recent audit panel.
-- **Secrets stay server-side.** `ANTHROPIC_API_KEY` lives in the Vite dev process; the browser only sees a `key_present: boolean`. `allowDangerouslyBrowserAccess` is deliberately unused. `.env`, `.env.*.local`, and customer-data overrides (`*.local.csv`, `sample-data/evidence-local/`) are gitignored.
-
-Suspected vulnerabilities — including prompt-injection or citation-loss regressions — go to `security@yeda-ai.com`. See [`SECURITY.md`](./SECURITY.md) for the full threat model and reporting flow.
-
-### What this demo does not do
-
-This repo is the open-source slice. Enterprise security primitives belong to the **Foundry tenant**, not to the demo:
-
-- No authentication, SSO, RBAC, or tenant isolation — Foundry provides these.
-- No encryption at rest, KMS rotation, or data-residency controls — Foundry provides these.
-- No DLP, PII minimization, or content-classification at ingest — Pipeline Builder + Functions handle these in a real tenant.
-- No immutable/signed audit log — the in-memory `AuditEvent` stream demonstrates the *shape*; Foundry's audit subsystem provides the durability.
-- No real customer data, real credentials, or real evidence — `sample-data/` is synthetic by policy. See [`SECURITY.md`](./SECURITY.md).
-
-The architecture is identical to a real Foundry deployment; only the substrate changes. [Talk to Yeda](https://www.yeda-ai.com/contact) for the production build.
-
 ## Quickstart
 
 Get from clone to the local reviewer desk in under 5 minutes.

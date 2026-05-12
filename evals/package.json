@@ -1,0 +1,19 @@
+{
+  "name": "@yoca/evals",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "eval:golden": "node --import tsx runner.ts golden",
+    "eval:hallucination": "node --import tsx runner.ts hallucination",
+    "eval:injection": "node --import tsx runner.ts injection",
+    "eval:smoke": "node --import tsx runner.ts smoke",
+    "lint": "eslint . --max-warnings=0",
+    "test": "vitest run",
+    "typecheck": "tsc --project tsconfig.json"
+  },
+  "dependencies": {
+    "@yoca/functions": "workspace:*",
+    "@yoca/logic": "workspace:*"
+  }
+}

@@ -1,0 +1,5 @@
+# GitHub repo funding panel.
+# `custom` accepts any URL Yeda controls; using the contact path keeps the
+# CTA consistent with the README footer.
+custom:
+  - "https://www.yeda-ai.com/contact"

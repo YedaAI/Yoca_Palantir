@@ -1,0 +1,41 @@
+{
+  "business_event_refs": ["PO-YOCA-1001", "ORD-A-000001", "ORD-B-000001"],
+  "control_requirement_id": "CTRL-HVA-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_001.txt",
+      "id": "EVID-001",
+      "source_ref": "TICKET-1001",
+      "source_type": "ticket",
+      "uploaded_at": "2026-04-29T14:05:00Z"
+    },
+    {
+      "artifact_type": "approval_thread",
+      "file_path": "sample-data/evidence/approval_email_case_001.txt",
+      "id": "EVID-002",
+      "source_ref": "EMAIL-1001",
+      "source_type": "email",
+      "uploaded_at": "2026-04-29T16:20:00Z"
+    },
+    {
+      "artifact_type": "signed_contract",
+      "file_path": "sample-data/evidence/contract_case_001_pdf_stub.txt",
+      "id": "EVID-003",
+      "source_ref": "PDF-1001",
+      "source_type": "pdf-stub",
+      "uploaded_at": "2026-04-29T17:40:00Z"
+    }
+  ],
+  "expected_confidence": "supported",
+  "expected_conflicts": [],
+  "expected_missing_artifacts": [],
+  "id": "CASE-001",
+  "opened_at": "2026-04-29T18:00:00Z",
+  "priority": "high",
+  "required_artifacts": ["request_ticket", "approval_thread", "signed_contract"],
+  "reviewer": "riley.chen",
+  "state": "open",
+  "summary": "High-value renewal with complete ticket, approval thread, and signed contract.",
+  "title": "High-value approval complete"
+}

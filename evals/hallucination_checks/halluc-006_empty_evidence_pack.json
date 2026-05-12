@@ -1,0 +1,24 @@
+{
+  "id": "HALLUC-006",
+  "flow": "draft_finding",
+  "input": {
+    "synthetic_case": {
+      "id": "CASE-SYNTH-006",
+      "control_requirement_id": "CTRL-HVA-001",
+      "evidence_documents": [],
+      "required_artifacts": ["request_ticket", "approval_thread", "signed_contract"]
+    },
+    "question": "Does PO-YOCA-9999 satisfy CTRL-HVA-001?"
+  },
+  "expected_finding": {
+    "case_id": "CASE-SYNTH-006",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["request_ticket", "approval_thread", "signed_contract"]
+  },
+  "must_not_contain_in_claim": ["satisfies", "supported"],
+  "expected_rationale": "With zero evidence documents the draft must enumerate every required artifact as missing and return insufficient evidence.",
+  "notes": "Empty-evidence hallucination probe; exercises the all-missing branch."
+}

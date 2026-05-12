@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1001
+Case ID: CASE-001
+Source Type: ticket
+Opened At: 2026-04-29T14:05:00Z
+Summary: Renew catastrophe intake services for Q3 claims overflow
+Detail: Customer: North Harbor Mutual
+Detail: External PO: PO-YOCA-1001
+Detail: Requested Amount USD: 48500
+Detail: Requester: dana.reed

@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-008",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-008",
+    "case_file": "sample-data/cases/case-008_ownership_conflict_with_contradictory_notes.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-008",
+    "citations": ["EVID-020", "EVID-021", "EVID-022"],
+    "claim": "Ownership notes contradict: System A retains samira.noor while System B records henry.kim as the accepted owner; the manager review was paused until the reviewer resolves the conflict.",
+    "confidence": "mixed",
+    "conflicts": ["ownership_notes_conflict (ASSIGN-3.2)"],
+    "missing_evidence": []
+  },
+  "expected_rationale": "ASSIGN-3.2 requires the contradiction between the two cited notes to surface in `Finding.conflicts` rather than be flattened into the claim.",
+  "notes": "Conflict-surfacing probe for CTRL-ASSIGN-001."
+}

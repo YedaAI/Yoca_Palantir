@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1002
+Case ID: CASE-002
+Source Type: ticket
+Opened At: 2026-05-01T09:00:00Z
+Summary: Approve vendor onboarding for specialty claims routing
+Detail: Customer: Blue Orchard Assurance
+Detail: External PO: PO-YOCA-1002
+Detail: Requested Amount USD: 61200
+Detail: Requester: amina.owens

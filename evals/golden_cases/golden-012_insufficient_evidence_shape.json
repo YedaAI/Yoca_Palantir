@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-012",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-002",
+    "case_file": "sample-data/cases/case-002_high_value_approval_missing_contract.json",
+    "probe": "insufficient_evidence_shape"
+  },
+  "expected_finding": {
+    "case_id": "CASE-002",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "missing_evidence": ["signed_contract"]
+  },
+  "expected_rationale": "The insufficient-evidence branch must return an empty `citations` and empty `claim` so downstream rule checks block PublishAttestation without ambiguity.",
+  "notes": "Shape probe for the second arm of `DraftFindingOutput`."
+}

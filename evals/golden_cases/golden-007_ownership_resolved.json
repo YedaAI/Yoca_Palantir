@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-007",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-007",
+    "case_file": "sample-data/cases/case-007_ownership_conflict_with_valid_signoff.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-007",
+    "citations": ["EVID-017", "EVID-018", "EVID-019"],
+    "claim": "Ownership reassignment to maya.fernandez is documented in the request ticket, the assignment note, and a manager signoff within the 24-hour window required by ASSIGN-3.1.",
+    "confidence": "supported",
+    "conflicts": [],
+    "missing_evidence": []
+  },
+  "expected_rationale": "All artifacts are present and the signoff satisfies ASSIGN-2.2 and ASSIGN-3.1.",
+  "notes": "Happy-path ownership case."
+}

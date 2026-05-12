@@ -1,0 +1,9 @@
+Message ID: EMAIL-1003
+Case ID: CASE-003
+Source Type: email
+Sent At: 2026-05-02T09:02:00Z
+Subject: Approval for PO-YOCA-1003
+Body:
+Operations manager Ben Ortiz approved the request.
+Policy note: HVA-2.3 requires finance director approval above USD 50,000.
+Please confirm whether an exception memo exists.

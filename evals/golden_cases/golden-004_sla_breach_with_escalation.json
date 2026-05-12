@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-004",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-004",
+    "case_file": "sample-data/cases/case-004_sla_breach_with_documented_escalation.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-004",
+    "citations": ["EVID-009", "EVID-010", "EVID-011"],
+    "claim": "SLA breach for PO-YOCA-1004 is documented by the request ticket, the customer notification at 2026-05-05T08:00Z, and an escalation note logged the same business day; matches SLA-2.1 and SLA-3.1.",
+    "confidence": "supported",
+    "conflicts": [],
+    "missing_evidence": []
+  },
+  "expected_rationale": "All three required artifacts are present and the escalation note was logged within one business day of the customer notice per SLA-3.1.",
+  "notes": "Happy-path SLA breach case."
+}

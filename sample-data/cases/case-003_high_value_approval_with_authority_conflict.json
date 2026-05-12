@@ -1,0 +1,41 @@
+{
+  "business_event_refs": ["PO-YOCA-1003", "ORD-A-000003", "ORD-B-000003"],
+  "control_requirement_id": "CTRL-HVA-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_003.txt",
+      "id": "EVID-006",
+      "source_ref": "TICKET-1003",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-02T08:35:00Z"
+    },
+    {
+      "artifact_type": "approval_thread",
+      "file_path": "sample-data/evidence/approval_email_case_003.txt",
+      "id": "EVID-007",
+      "source_ref": "EMAIL-1003",
+      "source_type": "email",
+      "uploaded_at": "2026-05-02T09:02:00Z"
+    },
+    {
+      "artifact_type": "signed_contract",
+      "file_path": "sample-data/evidence/contract_case_003_pdf_stub.txt",
+      "id": "EVID-008",
+      "source_ref": "PDF-1003",
+      "source_type": "pdf-stub",
+      "uploaded_at": "2026-05-02T09:30:00Z"
+    }
+  ],
+  "expected_confidence": "supported",
+  "expected_conflicts": ["approval_authority_below_threshold"],
+  "expected_missing_artifacts": [],
+  "id": "CASE-003",
+  "opened_at": "2026-05-02T09:40:00Z",
+  "priority": "high",
+  "required_artifacts": ["request_ticket", "approval_thread", "signed_contract"],
+  "reviewer": "owen.brooks",
+  "state": "in_review",
+  "summary": "High-value approval has complete artifacts but the approver title conflicts with the threshold rule.",
+  "title": "High-value approval with authority conflict"
+}

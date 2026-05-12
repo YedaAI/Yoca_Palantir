@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1009
+Case ID: CASE-008
+Source Type: ticket
+Opened At: 2026-05-08T07:55:00Z
+Summary: Ownership mismatch after weekend queue rollover
+Detail: Customer: Granite Field Assurance
+Detail: External PO: PO-YOCA-1008
+Detail: System A owner: samira.noor
+Detail: System B owner: henry.kim

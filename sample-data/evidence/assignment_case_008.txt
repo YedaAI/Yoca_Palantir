@@ -1,0 +1,8 @@
+Message ID: EMAIL-1011
+Case ID: CASE-008
+Source Type: email
+Sent At: 2026-05-08T08:05:00Z
+Subject: System A note for PO-YOCA-1008
+Body:
+System A states samira.noor retained ownership because the queue was reopened.
+System B states henry.kim accepted handoff at 07:40 UTC.

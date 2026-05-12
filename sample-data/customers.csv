@@ -1,0 +1,25 @@
+id,name,tier,region,primary_owner,source_a_customer_id,source_b_customer_id
+CUST-0001,North Harbor Mutual,platinum,NA-West,riley.chen,A-CUST-0001,B-CUST-0001
+CUST-0002,Blue Orchard Assurance,gold,APAC-JP,samira.noor,A-CUST-0002,B-CUST-0002
+CUST-0003,Summit Ledger Health,platinum,APAC-JP,owen.brooks,A-CUST-0003,B-CUST-0003
+CUST-0004,Cinder Path Benefits,standard,EU-DACH,maya.fernandez,A-CUST-0004,B-CUST-0004
+CUST-0005,Silver Beacon Risk,standard,EU-Nordics,noah.singh,A-CUST-0005,B-CUST-0005
+CUST-0006,Maple Radius Underwriting,gold,APAC-JP,talia.ross,A-CUST-0006,B-CUST-0006
+CUST-0007,Anchor Elm Coverage,gold,NA-East,henry.kim,A-CUST-0007,B-CUST-0007
+CUST-0008,Granite Field Assurance,gold,EU-Nordics,lina.alvarez,A-CUST-0008,B-CUST-0008
+CUST-0009,Lattice Harbor Mutual,gold,EU-Nordics,riley.chen,A-CUST-0009,B-CUST-0009
+CUST-0010,Bright Forge Claims,gold,NA-West,samira.noor,A-CUST-0010,B-CUST-0010
+CUST-0011,Signal Ridge Insurance,gold,APAC-JP,owen.brooks,A-CUST-0011,B-CUST-0011
+CUST-0012,River Thread Benefits,gold,EU-DACH,maya.fernandez,A-CUST-0012,B-CUST-0012
+CUST-0013,Keystone Lantern Assurance,gold,NA-East,noah.singh,A-CUST-0013,B-CUST-0013
+CUST-0014,Cobalt Meadow Coverage,gold,NA-West,talia.ross,A-CUST-0014,B-CUST-0014
+CUST-0015,Fjord Line Health,gold,APAC-JP,henry.kim,A-CUST-0015,B-CUST-0015
+CUST-0016,Iron Vale Mutual,standard,NA-East,lina.alvarez,A-CUST-0016,B-CUST-0016
+CUST-0017,Cedar Current Risk,standard,NA-West,riley.chen,A-CUST-0017,B-CUST-0017
+CUST-0018,Northline Prairie Benefits,platinum,EU-Nordics,samira.noor,A-CUST-0018,B-CUST-0018
+CUST-0019,Harbor Quartz Assurance,gold,NA-East,owen.brooks,A-CUST-0019,B-CUST-0019
+CUST-0020,Saffron Docket Underwriting,platinum,APAC-JP,maya.fernandez,A-CUST-0020,B-CUST-0020
+CUST-0021,Willow Atlas Coverage,standard,NA-West,noah.singh,A-CUST-0021,B-CUST-0021
+CUST-0022,Pioneer Mint Mutual,platinum,NA-West,talia.ross,A-CUST-0022,B-CUST-0022
+CUST-0023,Open Mesa Claims,gold,NA-West,henry.kim,A-CUST-0023,B-CUST-0023
+CUST-0024,Tidal Frame Assurance,platinum,NA-East,lina.alvarez,A-CUST-0024,B-CUST-0024

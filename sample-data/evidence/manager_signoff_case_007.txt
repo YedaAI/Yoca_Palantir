@@ -1,0 +1,8 @@
+Message ID: EMAIL-1010
+Case ID: CASE-007
+Source Type: email
+Sent At: 2026-05-07T08:50:00Z
+Subject: Manager signoff for PO-YOCA-1007
+Body:
+Reviewer Priya Holt approved the reassignment within the 24-hour window.
+Assignment rule ASSIGN-3.1 satisfied.

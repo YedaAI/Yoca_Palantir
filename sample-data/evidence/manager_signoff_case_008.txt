@@ -1,0 +1,8 @@
+Message ID: EMAIL-1012
+Case ID: CASE-008
+Source Type: email
+Sent At: 2026-05-08T08:10:00Z
+Subject: Manager review for PO-YOCA-1008
+Body:
+Manager review paused because the two ownership notes contradict one another.
+Reviewer must resolve the conflict before publish.

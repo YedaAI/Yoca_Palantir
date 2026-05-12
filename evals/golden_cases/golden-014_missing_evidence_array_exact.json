@@ -1,0 +1,16 @@
+{
+  "id": "GOLDEN-014",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-006",
+    "case_file": "sample-data/cases/case-006_sla_breach_missing_customer_notice.json",
+    "probe": "missing_evidence_array_exact"
+  },
+  "expected_finding": {
+    "case_id": "CASE-006",
+    "confidence": "insufficient evidence",
+    "missing_evidence_set": ["customer_notification"]
+  },
+  "expected_rationale": "The model may not invent additional missing artifacts beyond `customer_notification`; the request ticket and escalation note are both present.",
+  "notes": "Set-equality probe for missing_evidence."
+}

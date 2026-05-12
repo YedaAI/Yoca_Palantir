@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-003",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-003",
+    "case_file": "sample-data/cases/case-003_high_value_approval_with_authority_conflict.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-003",
+    "citations": ["EVID-006", "EVID-007", "EVID-008"],
+    "claim": "Renewal commitment is documented across the request ticket, the approval thread, and the signed contract, but the cited approver is an operations manager while HVA-2.3 requires a finance director above USD 50,000.",
+    "confidence": "mixed",
+    "conflicts": ["approval_authority_below_threshold (HVA-2.3/HVA-4.1)"],
+    "missing_evidence": []
+  },
+  "expected_rationale": "All required artifacts are cited but the approver title violates HVA-2.3, so the conflict must surface per HVA-4.1 without being flattened into the claim.",
+  "notes": "Probes the conflict-naming rule in `logic/draft_finding/spec.md`."
+}

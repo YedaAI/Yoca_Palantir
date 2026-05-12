@@ -1,0 +1,8 @@
+Message ID: EMAIL-1009
+Case ID: CASE-007
+Source Type: email
+Sent At: 2026-05-07T08:40:00Z
+Subject: Assignment clarification for PO-YOCA-1007
+Body:
+Analyst note confirms the case should sit with maya.fernandez after the 08:30 UTC rotation.
+Assignment policy ASSIGN-2.2 triggered because the customer is in EU-DACH.

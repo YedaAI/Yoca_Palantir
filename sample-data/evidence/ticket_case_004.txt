@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1004
+Case ID: CASE-004
+Source Type: ticket
+Opened At: 2026-05-04T12:00:00Z
+Summary: Claims-platform remediation delivery running behind SLA
+Detail: Customer: Cinder Path Benefits
+Detail: External PO: PO-YOCA-1004
+Detail: SLA Window Hours: 48
+Detail: Owner: maya.fernandez

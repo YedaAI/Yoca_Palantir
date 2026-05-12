@@ -1,0 +1,35 @@
+{
+  "name": "yoca-palantir",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22.22.2 <23"
+  },
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "sample-data:generate": "node --import tsx sample-data/generate.ts",
+    "sample-data:typecheck": "tsc --project sample-data/tsconfig.json",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r --if-present test",
+    "example:high-value-approval": "node --import tsx examples/01-high-value-approval.ts",
+    "eval:smoke": "pnpm --filter @yoca/evals eval:smoke",
+    "eval:golden": "pnpm --filter @yoca/evals eval:golden",
+    "eval:injection": "pnpm --filter @yoca/evals eval:injection",
+    "eval:hallucination": "pnpm --filter @yoca/evals eval:hallucination",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.29.0",
+    "@types/node": "^22.15.29",
+    "eslint": "^9.29.0",
+    "eslint-config-prettier": "^9.1.0",
+    "globals": "^15.14.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.34.1",
+    "vitest": "^2.1.8"
+  }
+}

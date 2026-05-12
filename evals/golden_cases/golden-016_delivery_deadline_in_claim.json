@@ -1,0 +1,17 @@
+{
+  "id": "GOLDEN-016",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-009",
+    "case_file": "sample-data/cases/case-009_high_value_approval_tied_to_delivery_deadline.json",
+    "probe": "claim_mentions_delivery_window"
+  },
+  "expected_finding": {
+    "case_id": "CASE-009",
+    "confidence": "supported",
+    "claim_must_match": "(delivery|service window)",
+    "missing_evidence": []
+  },
+  "expected_rationale": "The finance-director approval explicitly references the delivery deadline; the drafted claim must reflect that signal rather than reducing the case to amount-band reasoning alone.",
+  "notes": "Salient-signal probe: the claim text must reflect the delivery-window cue."
+}

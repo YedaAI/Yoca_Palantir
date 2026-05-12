@@ -1,0 +1,10 @@
+Document ID: PDF-1003
+Case ID: CASE-003
+Source Type: pdf-stub
+Captured At: 2026-05-02T09:30:00Z
+Title: Executed expansion summary
+Extracted Text:
+Customer: Summit Ledger Health
+Signer: Ben Ortiz, Operations Manager
+Effective Date: 2026-05-03
+Total Contract Value USD: 73000

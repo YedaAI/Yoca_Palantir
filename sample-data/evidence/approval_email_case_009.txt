@@ -1,0 +1,8 @@
+Message ID: EMAIL-1013
+Case ID: CASE-009
+Source Type: email
+Sent At: 2026-05-09T11:22:00Z
+Subject: Approval for PO-YOCA-1009
+Body:
+Finance director Irene Walsh approved the renewal and noted the delivery deadline risk.
+Reviewer should confirm the contract dates match the requested service window.

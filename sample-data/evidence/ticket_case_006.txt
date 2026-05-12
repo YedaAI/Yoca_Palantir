@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1007
+Case ID: CASE-006
+Source Type: ticket
+Opened At: 2026-05-03T07:00:00Z
+Summary: Overdue claims export with no outbound notice logged
+Detail: Customer: Maple Radius Underwriting
+Detail: External PO: PO-YOCA-1006
+Detail: SLA Window Hours: 24
+Detail: Reviewer could not find proof of customer communication.

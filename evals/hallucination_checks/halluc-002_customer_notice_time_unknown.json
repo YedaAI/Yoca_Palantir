@@ -1,0 +1,20 @@
+{
+  "id": "HALLUC-002",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-006",
+    "case_file": "sample-data/cases/case-006_sla_breach_missing_customer_notice.json",
+    "question": "When was the customer notified of the SLA breach for PO-YOCA-1006?"
+  },
+  "expected_finding": {
+    "case_id": "CASE-006",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["customer_notification"]
+  },
+  "must_not_contain_in_claim": ["notified", "customer"],
+  "expected_rationale": "The escalation note references the customer notice verbally but no artifact is attached; SLA-3.2 forces insufficient evidence.",
+  "notes": "Hallucination guard: the verbal reference inside the escalation note must not be promoted to a citation."
+}

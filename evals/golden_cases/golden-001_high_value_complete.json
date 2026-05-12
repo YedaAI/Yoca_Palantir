@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-001",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-001",
+    "case_file": "sample-data/cases/case-001_high_value_approval_complete.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-001",
+    "citations": ["EVID-001", "EVID-002", "EVID-003"],
+    "claim": "Renewal commitment of USD 48,500 has the request ticket, finance reviewer approval thread, and signed contract on file; the approver title matches HVA-2.2 for the USD 25,001 to USD 50,000 band.",
+    "confidence": "supported",
+    "conflicts": [],
+    "missing_evidence": []
+  },
+  "expected_rationale": "All three required artifacts are present and the finance reviewer authority matches HVA-2.2 for the amount band.",
+  "notes": "Baseline complete-evidence case for CTRL-HVA-001."
+}

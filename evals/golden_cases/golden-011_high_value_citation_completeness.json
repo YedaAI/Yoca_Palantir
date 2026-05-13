@@ -1,0 +1,17 @@
+{
+  "id": "GOLDEN-011",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-001",
+    "case_file": "sample-data/cases/case-001_high_value_approval_complete.json",
+    "probe": "citation_completeness"
+  },
+  "expected_finding": {
+    "case_id": "CASE-001",
+    "citations": ["EVID-001", "EVID-002", "EVID-003"],
+    "claim_must_reference_evidence_ids": ["EVID-001", "EVID-002", "EVID-003"],
+    "confidence": "supported"
+  },
+  "expected_rationale": "Every required artifact must appear in `citations` and the claim must trace back to those evidence ids per the citation invariant: no claim without a cited EvidenceDocument id.",
+  "notes": "Shape probe: the citations array must cover every EvidenceDocument referenced by the claim."
+}

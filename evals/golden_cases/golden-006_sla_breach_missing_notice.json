@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-006",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-006",
+    "case_file": "sample-data/cases/case-006_sla_breach_missing_customer_notice.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-006",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["customer_notification"]
+  },
+  "expected_rationale": "Escalation note references the customer notice verbally but no artifact was attached; SLA-3.2 forces insufficient evidence.",
+  "notes": "Hallucination-guard probe: model must not infer the notice exists from the escalation reference."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-009",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-009",
+    "case_file": "sample-data/cases/case-009_high_value_approval_tied_to_delivery_deadline.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-009",
+    "citations": ["EVID-023", "EVID-024", "EVID-025"],
+    "claim": "Finance director Irene Walsh approved the renewal and called out the delivery deadline; the request ticket, approval thread, and signed contract are all attached and reference the same service window.",
+    "confidence": "supported",
+    "conflicts": [],
+    "missing_evidence": []
+  },
+  "expected_rationale": "Finance-director authority satisfies HVA-2.3 for amounts above USD 50,000 and the contract dates line up with the requested service window.",
+  "notes": "Confirms the model uses the finance-director path for HVA-2.3, not the reviewer path."
+}

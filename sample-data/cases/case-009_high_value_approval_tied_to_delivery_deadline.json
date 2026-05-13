@@ -1,0 +1,41 @@
+{
+  "business_event_refs": ["PO-YOCA-1009", "ORD-A-000009", "ORD-B-000009"],
+  "control_requirement_id": "CTRL-HVA-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_009.txt",
+      "id": "EVID-023",
+      "source_ref": "TICKET-1010",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-09T11:00:00Z"
+    },
+    {
+      "artifact_type": "approval_thread",
+      "file_path": "sample-data/evidence/approval_email_case_009.txt",
+      "id": "EVID-024",
+      "source_ref": "EMAIL-1013",
+      "source_type": "email",
+      "uploaded_at": "2026-05-09T11:22:00Z"
+    },
+    {
+      "artifact_type": "signed_contract",
+      "file_path": "sample-data/evidence/contract_case_009_pdf_stub.txt",
+      "id": "EVID-025",
+      "source_ref": "PDF-1009",
+      "source_type": "pdf-stub",
+      "uploaded_at": "2026-05-09T11:45:00Z"
+    }
+  ],
+  "expected_confidence": "supported",
+  "expected_conflicts": [],
+  "expected_missing_artifacts": [],
+  "id": "CASE-009",
+  "opened_at": "2026-05-09T12:00:00Z",
+  "priority": "high",
+  "required_artifacts": ["request_ticket", "approval_thread", "signed_contract"],
+  "reviewer": "samira.noor",
+  "state": "open",
+  "summary": "High-value approval with full evidence and an SLA-sensitive delivery date called out in the artifacts.",
+  "title": "High-value approval tied to delivery deadline"
+}

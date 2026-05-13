@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1010
+Case ID: CASE-009
+Source Type: ticket
+Opened At: 2026-05-09T11:00:00Z
+Summary: Approve escalation analytics renewal before deadline
+Detail: Customer: Lattice Harbor Mutual
+Detail: External PO: PO-YOCA-1009
+Detail: Requested Amount USD: 55000
+Detail: Ticket references SLA-sensitive delivery on 2026-05-14.

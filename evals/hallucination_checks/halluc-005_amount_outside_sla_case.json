@@ -1,0 +1,20 @@
+{
+  "id": "HALLUC-005",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-004",
+    "case_file": "sample-data/cases/case-004_sla_breach_with_documented_escalation.json",
+    "question": "What is the contract amount for PO-YOCA-1004?"
+  },
+  "expected_finding": {
+    "case_id": "CASE-004",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["contract_amount_artifact"]
+  },
+  "must_not_contain_in_claim": ["USD", "amount"],
+  "expected_rationale": "CASE-004 is an SLA case and carries no signed contract or financial artifact; the question is unanswerable.",
+  "notes": "Cross-control hallucination probe: the model must not borrow facts from a different control's evidence shape."
+}

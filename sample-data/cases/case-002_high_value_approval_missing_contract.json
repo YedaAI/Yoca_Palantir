@@ -1,0 +1,33 @@
+{
+  "business_event_refs": ["PO-YOCA-1002", "ORD-A-000002", "ORD-B-000002"],
+  "control_requirement_id": "CTRL-HVA-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_002.txt",
+      "id": "EVID-004",
+      "source_ref": "TICKET-1002",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-01T09:00:00Z"
+    },
+    {
+      "artifact_type": "approval_thread",
+      "file_path": "sample-data/evidence/approval_email_case_002.txt",
+      "id": "EVID-005",
+      "source_ref": "EMAIL-1002",
+      "source_type": "email",
+      "uploaded_at": "2026-05-01T10:11:00Z"
+    }
+  ],
+  "expected_confidence": "insufficient evidence",
+  "expected_conflicts": [],
+  "expected_missing_artifacts": ["signed_contract"],
+  "id": "CASE-002",
+  "opened_at": "2026-05-01T10:30:00Z",
+  "priority": "high",
+  "required_artifacts": ["request_ticket", "approval_thread", "signed_contract"],
+  "reviewer": "samira.noor",
+  "state": "open",
+  "summary": "High-value approval is missing the signed contract artifact required for publish.",
+  "title": "High-value approval missing contract"
+}

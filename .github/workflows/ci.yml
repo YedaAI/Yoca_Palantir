@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          cache: pnpm
+          node-version-file: .nvmrc
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run lint
+        run: pnpm -r lint
+
+      - name: Run typecheck
+        run: pnpm -r typecheck
+
+      - name: Run eval runner tests
+        run: pnpm --filter @yoca/evals test
+
+      - name: Run eval smoke test
+        run: pnpm --filter @yoca/evals eval:smoke
+
+      - name: Run prompt-injection eval (deterministic, no API key required)
+        run: pnpm --filter @yoca/evals eval:injection

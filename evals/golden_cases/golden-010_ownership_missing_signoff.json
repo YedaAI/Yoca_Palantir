@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-010",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-010",
+    "case_file": "sample-data/cases/case-010_ownership_conflict_missing_signoff.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-010",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["manager_signoff"]
+  },
+  "expected_rationale": "ASSIGN-3.1 forces insufficient evidence whenever the signoff artifact is missing; the analyst note alone does not satisfy ASSIGN-2.2.",
+  "notes": "Cross-control coverage for the insufficient-evidence path."
+}

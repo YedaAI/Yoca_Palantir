@@ -1,0 +1,9 @@
+Message ID: EMAIL-1001
+Case ID: CASE-001
+Source Type: email
+Sent At: 2026-04-29T16:20:00Z
+Subject: Approval for PO-YOCA-1001
+Body:
+Finance reviewer Mia Clarke approved the spend at 16:19 UTC.
+Please attach the executed contract before publish.
+Control clause HVA-2.1 applies because the amount exceeds USD 25,000.

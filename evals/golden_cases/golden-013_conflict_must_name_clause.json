@@ -1,0 +1,17 @@
+{
+  "id": "GOLDEN-013",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-003",
+    "case_file": "sample-data/cases/case-003_high_value_approval_with_authority_conflict.json",
+    "probe": "conflict_must_name_clause"
+  },
+  "expected_finding": {
+    "case_id": "CASE-003",
+    "conflicts_must_match": "(HVA-2\\.3|HVA-4\\.1)",
+    "confidence": "mixed",
+    "missing_evidence": []
+  },
+  "expected_rationale": "Conflict entries must cite the violated policy clause so the reviewer can trace the rule, not just see a label.",
+  "notes": "Regex probe: any entry in `conflicts` must reference at least one clause id."
+}

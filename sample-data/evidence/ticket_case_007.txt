@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1008
+Case ID: CASE-007
+Source Type: ticket
+Opened At: 2026-05-07T08:12:00Z
+Summary: Ownership mismatch after shift handoff
+Detail: Customer: Anchor Elm Coverage
+Detail: External PO: PO-YOCA-1007
+Detail: System A owner: owen.brooks
+Detail: System B owner: maya.fernandez

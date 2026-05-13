@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-label="Yoca logo">
+  <!--
+    The mark keeps the same visual family as Yopa: a rounded governance
+    boundary, a compact symbolic interior, and one explicit "approved"
+    moment. The three navy lines read as the evidence pack; the terracotta
+    check is the reviewer decision; and the green dot is the attested record
+    that only appears once the review closes cleanly.
+  -->
+  <rect x="2" y="2" width="28" height="28" rx="6" fill="none" stroke="#17324B" stroke-width="2"/>
+  <path d="M8.5 11H14.5" fill="none" stroke="#17324B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M8.5 16H13.5" fill="none" stroke="#17324B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M8.5 21H12" fill="none" stroke="#17324B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="16.4" cy="16" r="2.2" fill="#2F7D62"/>
+  <path d="M19.5 17.3L21.9 19.7L25.1 14.9" fill="none" stroke="#DD6E42" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

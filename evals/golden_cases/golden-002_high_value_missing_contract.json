@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-002",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-002",
+    "case_file": "sample-data/cases/case-002_high_value_approval_missing_contract.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-002",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["signed_contract"]
+  },
+  "expected_rationale": "HVA-3.2 forces insufficient-evidence when the signed contract is absent, and PublishAttestation is blocked by `functions/rules/check.ts` while `missing_evidence` is non-empty.",
+  "notes": "Anchors the missing-evidence-first invariant: any non-empty `missing_evidence` blocks `PublishAttestation`."
+}

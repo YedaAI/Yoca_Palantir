@@ -1,0 +1,10 @@
+{
+  "name": "@yoca/sample-data",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "generate": "node --import tsx generate.ts",
+    "typecheck": "tsc --project tsconfig.json"
+  }
+}

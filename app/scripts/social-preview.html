@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Yoca · social preview</title>
+    <style>
+      :root {
+        --bg: #0f141b;
+        --panel: #171e27;
+        --panel-2: #1f2734;
+        --line: #2a3343;
+        --text: #edf2f7;
+        --muted: #9ba8b8;
+        --accent: #2f80ed;
+        --accent-soft: rgba(47, 128, 237, 0.18);
+        --evidence: #f2c94c;
+        --approval: #27ae60;
+        --warn: #e26d6d;
+        --warn-bg: rgba(226, 109, 109, 0.18);
+        --approval-bg: rgba(39, 174, 96, 0.18);
+        --evidence-bg: rgba(242, 201, 76, 0.18);
+        --accent-bg: rgba(47, 128, 237, 0.18);
+        --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        font-smooth: always;
+      }
+      .canvas {
+        width: 1280px;
+        height: 640px;
+        padding: 40px 48px;
+        background:
+          radial-gradient(1100px 480px at 12% -10%, rgba(47, 128, 237, 0.12), transparent 60%),
+          radial-gradient(900px 420px at 105% 110%, rgba(39, 174, 96, 0.1), transparent 60%),
+          var(--bg);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        gap: 24px 32px;
+        position: relative;
+        overflow: hidden;
+      }
+      /* faint grid */
+      .canvas::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        background-size: 32px 32px;
+        pointer-events: none;
+        mask-image: radial-gradient(ellipse at center, black 50%, transparent 90%);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        grid-column: 1 / -1;
+      }
+      .brand-mark {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #1c2433, #0f141b);
+        border: 1px solid var(--line);
+        display: grid;
+        place-items: center;
+      }
+      .brand-mark svg {
+        display: block;
+      }
+      .brand-copy {
+        line-height: 1.1;
+      }
+      .brand-name {
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+      }
+      .brand-sub {
+        font-size: 14px;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+      .brand-tag {
+        margin-left: auto;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: var(--muted);
+        padding: 6px 12px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .left {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+      }
+      .headline {
+        font-size: 42px;
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+        margin: 0;
+      }
+      .headline em {
+        color: var(--accent);
+        font-style: normal;
+      }
+      .sub {
+        font-size: 16.5px;
+        color: var(--muted);
+        line-height: 1.45;
+        max-width: 560px;
+        margin: 0;
+      }
+      .badges {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 6px;
+      }
+      .pill {
+        font-size: 12.5px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.02);
+        color: var(--text);
+        white-space: nowrap;
+        font-weight: 600;
+      }
+      .pill.approval {
+        color: var(--approval);
+        border-color: rgba(39, 174, 96, 0.45);
+      }
+      .pill.evidence {
+        color: var(--evidence);
+        border-color: rgba(242, 201, 76, 0.45);
+      }
+      .pill.accent {
+        color: var(--accent);
+        border-color: rgba(47, 128, 237, 0.55);
+      }
+
+      .right {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .product-card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 16px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .card-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .card-title {
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+      }
+      .card-meta {
+        font-size: 11.5px;
+        color: var(--muted);
+        font-family: var(--mono);
+      }
+
+      .stat-row {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+      }
+      .stat {
+        background: var(--panel-2);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        position: relative;
+      }
+      .stat-value {
+        font-size: 22px;
+        font-weight: 800;
+        line-height: 1.1;
+        font-variant-numeric: tabular-nums;
+      }
+      .stat-label {
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--muted);
+      }
+      .stat-arrow {
+        position: absolute;
+        top: 8px;
+        right: 10px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .stat.warn {
+        border-color: rgba(226, 109, 109, 0.45);
+      }
+      .stat.warn .stat-value {
+        color: var(--warn);
+      }
+      .stat.ok {
+        border-color: rgba(39, 174, 96, 0.45);
+      }
+      .stat.ok .stat-value {
+        color: var(--approval);
+      }
+      .stat.attn {
+        border-color: rgba(242, 201, 76, 0.45);
+      }
+      .stat.attn .stat-value {
+        color: var(--evidence);
+      }
+
+      .chart-row {
+        display: grid;
+        grid-template-columns: 1fr 0.85fr;
+        gap: 14px;
+        align-items: stretch;
+      }
+      .mini-panel {
+        background: var(--panel-2);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .mini-title {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+      .bar {
+        display: grid;
+        grid-template-columns: 80px 1fr 28px;
+        gap: 8px;
+        align-items: center;
+        font-size: 11.5px;
+      }
+      .bar code {
+        font-family: var(--mono);
+        color: var(--muted);
+      }
+      .bar-track {
+        height: 8px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .bar-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--accent), #60a5fa);
+        border-radius: 4px;
+      }
+      .bar-value {
+        text-align: right;
+        font-family: var(--mono);
+        color: var(--text);
+      }
+
+      .donut-wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .donut-legend {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        font-size: 11.5px;
+      }
+      .swatch {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 2px;
+        margin-right: 6px;
+        vertical-align: 1px;
+      }
+      .legend-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: var(--text);
+      }
+      .legend-row strong {
+        font-family: var(--mono);
+        color: var(--muted);
+      }
+
+      .footer {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .footer .cta {
+        color: var(--text);
+        font-weight: 600;
+      }
+      .footer .url {
+        font-family: var(--mono);
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <div class="brand">
+        <div class="brand-mark">
+          <!-- Yoca shield -->
+          <svg width="34" height="34" viewBox="0 0 32 32" fill="none">
+            <path
+              d="M16 2 L28 7 V17 C28 23 22 28 16 30 C10 28 4 23 4 17 V7 Z"
+              fill="#1f2734"
+              stroke="#2f80ed"
+              stroke-width="1.5"
+            />
+            <path
+              d="M11 13 L16 19 L21 13"
+              stroke="#f2c94c"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              fill="none"
+            />
+            <circle cx="16" cy="22" r="1.6" fill="#27ae60" />
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-name">Yoca</div>
+          <div class="brand-sub">
+            Reviewer-grade compliance evidence desk · built on Palantir Foundry
+          </div>
+        </div>
+        <div class="brand-tag">Open source · Yeda AI</div>
+      </div>
+
+      <div class="left">
+        <h1 class="headline">
+          Clickable overview.<br />
+          Every stat drills into <em>the data behind it</em>.
+        </h1>
+        <p class="sub">
+          Gather evidence. Cite policy. Flag missing artifacts. Draft typed findings and only
+          publish attestations after a human reviewer signs off.
+        </p>
+        <div class="badges">
+          <span class="pill approval">Human sign-off required</span>
+          <span class="pill evidence">Citation-first</span>
+          <span class="pill accent">Built on Palantir Foundry</span>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="product-card">
+          <div class="card-header">
+            <span class="card-title">Reviewer desk · Overview</span>
+            <span class="card-meta">/queue ← click any stat</span>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat">
+              <span class="stat-arrow">↗</span>
+              <span class="stat-value">7</span>
+              <span class="stat-label">Active cases</span>
+            </div>
+            <div class="stat warn">
+              <span class="stat-arrow">↗</span>
+              <span class="stat-value">2</span>
+              <span class="stat-label">Missing evidence</span>
+            </div>
+            <div class="stat attn">
+              <span class="stat-arrow">↗</span>
+              <span class="stat-value">1</span>
+              <span class="stat-label">Conflict cases</span>
+            </div>
+            <div class="stat ok">
+              <span class="stat-arrow">↗</span>
+              <span class="stat-value">3</span>
+              <span class="stat-label">Attestations / wk</span>
+            </div>
+          </div>
+
+          <div class="chart-row">
+            <div class="mini-panel">
+              <span class="mini-title">Cases by control</span>
+              <div class="bar">
+                <code>SOX-302</code>
+                <div class="bar-track"><div class="bar-fill" style="width: 90%"></div></div>
+                <span class="bar-value">4</span>
+              </div>
+              <div class="bar">
+                <code>ISO-A.5.15</code>
+                <div class="bar-track"><div class="bar-fill" style="width: 60%"></div></div>
+                <span class="bar-value">3</span>
+              </div>
+              <div class="bar">
+                <code>HIPAA-164</code>
+                <div class="bar-track"><div class="bar-fill" style="width: 35%"></div></div>
+                <span class="bar-value">2</span>
+              </div>
+              <div class="bar">
+                <code>PCI-12.5</code>
+                <div class="bar-track"><div class="bar-fill" style="width: 22%"></div></div>
+                <span class="bar-value">1</span>
+              </div>
+            </div>
+
+            <div class="mini-panel">
+              <span class="mini-title">Findings by confidence</span>
+              <div class="donut-wrap">
+                <svg width="92" height="92" viewBox="0 0 100 100">
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="38"
+                    fill="none"
+                    stroke="rgba(255,255,255,0.05)"
+                    stroke-width="14"
+                  />
+                  <!-- supported 55% -->
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="38"
+                    fill="none"
+                    stroke="#27ae60"
+                    stroke-width="14"
+                    stroke-dasharray="131.3 238.8"
+                    stroke-dashoffset="59.7"
+                    transform="rotate(-90 50 50)"
+                    stroke-linecap="butt"
+                  />
+                  <!-- mixed 30% -->
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="38"
+                    fill="none"
+                    stroke="#f2c94c"
+                    stroke-width="14"
+                    stroke-dasharray="71.6 238.8"
+                    stroke-dashoffset="-71.6"
+                    transform="rotate(-90 50 50)"
+                    stroke-linecap="butt"
+                  />
+                  <!-- insufficient 15% -->
+                  <circle
+                    cx="50"
+                    cy="50"
+                    r="38"
+                    fill="none"
+                    stroke="#e26d6d"
+                    stroke-width="14"
+                    stroke-dasharray="35.8 238.8"
+                    stroke-dashoffset="-143.2"
+                    transform="rotate(-90 50 50)"
+                    stroke-linecap="butt"
+                  />
+                  <text
+                    x="50"
+                    y="52"
+                    text-anchor="middle"
+                    dominant-baseline="middle"
+                    fill="#edf2f7"
+                    font-size="18"
+                    font-weight="800"
+                    font-family="ui-monospace,Menlo"
+                  >
+                    12
+                  </text>
+                </svg>
+                <ul class="donut-legend" style="list-style: none; padding: 0; margin: 0">
+                  <li class="legend-row">
+                    <span><span class="swatch" style="background: #27ae60"></span>Supported</span>
+                    <strong>7</strong>
+                  </li>
+                  <li class="legend-row">
+                    <span><span class="swatch" style="background: #f2c94c"></span>Mixed</span>
+                    <strong>3</strong>
+                  </li>
+                  <li class="legend-row">
+                    <span
+                      ><span class="swatch" style="background: #e26d6d"></span>Insufficient</span
+                    >
+                    <strong>2</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span class="cta">Open-source showcase by Yeda AI</span>
+        <span class="url">www.yeda-ai.com/contact</span>
+      </div>
+    </div>
+  </body>
+</html>

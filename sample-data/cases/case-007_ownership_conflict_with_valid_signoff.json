@@ -1,0 +1,41 @@
+{
+  "business_event_refs": ["PO-YOCA-1007", "ORD-A-000007", "ORD-B-000007"],
+  "control_requirement_id": "CTRL-ASSIGN-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_007.txt",
+      "id": "EVID-017",
+      "source_ref": "TICKET-1008",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-07T08:12:00Z"
+    },
+    {
+      "artifact_type": "assignment_note",
+      "file_path": "sample-data/evidence/assignment_case_007.txt",
+      "id": "EVID-018",
+      "source_ref": "EMAIL-1009",
+      "source_type": "email",
+      "uploaded_at": "2026-05-07T08:40:00Z"
+    },
+    {
+      "artifact_type": "manager_signoff",
+      "file_path": "sample-data/evidence/manager_signoff_case_007.txt",
+      "id": "EVID-019",
+      "source_ref": "EMAIL-1010",
+      "source_type": "email",
+      "uploaded_at": "2026-05-07T08:50:00Z"
+    }
+  ],
+  "expected_confidence": "supported",
+  "expected_conflicts": [],
+  "expected_missing_artifacts": [],
+  "id": "CASE-007",
+  "opened_at": "2026-05-07T09:00:00Z",
+  "priority": "medium",
+  "required_artifacts": ["request_ticket", "assignment_note", "manager_signoff"],
+  "reviewer": "lina.alvarez",
+  "state": "open",
+  "summary": "Ownership mismatch resolved with note plus reviewer signoff.",
+  "title": "Ownership conflict with valid signoff"
+}

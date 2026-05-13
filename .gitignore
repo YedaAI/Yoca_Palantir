@@ -1,0 +1,40 @@
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+*.swp
+*~
+*.tsbuildinfo
+Thumbs.db
+
+.idea/
+.vscode/
+.pnpm-store/
+coverage/
+
+# Internal-only — never publish to the public repo.
+CLAUDE.md
+AGENTS.md
+.claude/
+memory/
+docs/
+
+# Scratch outputs from the screen-recording pipeline; the polished outputs
+# (`media/demo.{webm,mp4,gif}` and the `media/frames/` Product snapshots
+# referenced from the README) ship instead.
+media/video-tmp/
+media/video-tmp-*/
+
+# Local-only evidence overrides — keep customer data off the public repo.
+sample-data/customers.local.csv
+sample-data/orders_system_a.local.csv
+sample-data/orders_system_b.local.csv
+sample-data/*.local.csv
+sample-data/evidence-local/
+sample-data/evidence/*.local.*
+sample-data/evidence/*.private.*
+SECURITY.md

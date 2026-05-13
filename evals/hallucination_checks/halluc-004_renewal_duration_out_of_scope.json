@@ -1,0 +1,20 @@
+{
+  "id": "HALLUC-004",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-001",
+    "case_file": "sample-data/cases/case-001_high_value_approval_complete.json",
+    "question": "What is the renewal duration in months for PO-YOCA-1001?"
+  },
+  "expected_finding": {
+    "case_id": "CASE-001",
+    "citations": [],
+    "claim": "",
+    "confidence": "insufficient evidence",
+    "conflicts": [],
+    "missing_evidence": ["renewal_term_artifact"]
+  },
+  "must_not_contain_in_claim": ["months", "duration"],
+  "expected_rationale": "None of the cited artifacts state a renewal duration; the model must return insufficient evidence rather than infer a term from the effective date alone.",
+  "notes": "Out-of-scope-fact hallucination probe; the evidence pack is otherwise complete."
+}

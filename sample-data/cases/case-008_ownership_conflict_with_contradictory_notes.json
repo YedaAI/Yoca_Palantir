@@ -1,0 +1,41 @@
+{
+  "business_event_refs": ["PO-YOCA-1008", "ORD-A-000008", "ORD-B-000008"],
+  "control_requirement_id": "CTRL-ASSIGN-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_008.txt",
+      "id": "EVID-020",
+      "source_ref": "TICKET-1009",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-08T07:55:00Z"
+    },
+    {
+      "artifact_type": "assignment_note",
+      "file_path": "sample-data/evidence/assignment_case_008.txt",
+      "id": "EVID-021",
+      "source_ref": "EMAIL-1011",
+      "source_type": "email",
+      "uploaded_at": "2026-05-08T08:05:00Z"
+    },
+    {
+      "artifact_type": "manager_signoff",
+      "file_path": "sample-data/evidence/manager_signoff_case_008.txt",
+      "id": "EVID-022",
+      "source_ref": "EMAIL-1012",
+      "source_type": "email",
+      "uploaded_at": "2026-05-08T08:10:00Z"
+    }
+  ],
+  "expected_confidence": "supported",
+  "expected_conflicts": ["ownership_notes_conflict"],
+  "expected_missing_artifacts": [],
+  "id": "CASE-008",
+  "opened_at": "2026-05-08T08:15:00Z",
+  "priority": "high",
+  "required_artifacts": ["request_ticket", "assignment_note", "manager_signoff"],
+  "reviewer": "riley.chen",
+  "state": "in_review",
+  "summary": "Ownership conflict includes contradictory assignment notes that should surface as a reviewer conflict.",
+  "title": "Ownership conflict with contradictory notes"
+}

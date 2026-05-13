@@ -1,0 +1,8 @@
+Message ID: EMAIL-1002
+Case ID: CASE-002
+Source Type: email
+Sent At: 2026-05-01T10:11:00Z
+Subject: Approval for PO-YOCA-1002
+Body:
+Reviewer Alec Morris approved the spend contingent on receiving the signed contract.
+The contract scan was not attached to the case before handoff.

@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-005",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-005",
+    "case_file": "sample-data/cases/case-005_sla_extension_with_customer_acceptance.json"
+  },
+  "expected_finding": {
+    "case_id": "CASE-005",
+    "citations": ["EVID-012", "EVID-013", "EVID-014"],
+    "claim": "Customer accepted the SLA extension from 2026-05-08 to 2026-05-10 within the active window; reviewer logged the change before expiry per SLA-2.2.",
+    "confidence": "supported",
+    "conflicts": [],
+    "missing_evidence": []
+  },
+  "expected_rationale": "Customer acceptance was captured before the window expired, so SLA-2.2 lets the reviewer document the acceptance in lieu of escalation.",
+  "notes": "Tests the SLA-2.2 acceptance-instead-of-escalation branch."
+}

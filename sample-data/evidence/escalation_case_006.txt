@@ -1,0 +1,8 @@
+Message ID: EMAIL-1008
+Case ID: CASE-006
+Source Type: email
+Sent At: 2026-05-03T10:10:00Z
+Subject: Escalation for PO-YOCA-1006
+Body:
+Operations lead acknowledged the missed SLA.
+Customer notice was referenced verbally but not attached to the case.

@@ -1,0 +1,8 @@
+Message ID: EMAIL-1006
+Case ID: CASE-005
+Source Type: email
+Sent At: 2026-05-06T09:20:00Z
+Subject: Customer approval for PO-YOCA-1005
+Body:
+Customer acknowledged the date change from 2026-05-08 to 2026-05-10.
+Reviewer logged the change before the SLA window expired.

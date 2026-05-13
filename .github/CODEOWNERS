@@ -1,0 +1,5 @@
+# Default owners for everything in this repository.
+# Replace @YedaAI with the actual GitHub handle or team once the org is set up.
+
+/.github/ @twainstain
+/.github/CODEOWNERS @twainstain

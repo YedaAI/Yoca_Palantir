@@ -1,0 +1,41 @@
+{
+  "business_event_refs": ["PO-YOCA-1005", "ORD-A-000005", "ORD-B-000005"],
+  "control_requirement_id": "CTRL-SLA-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_005.txt",
+      "id": "EVID-012",
+      "source_ref": "TICKET-1006",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-06T09:10:00Z"
+    },
+    {
+      "artifact_type": "customer_notification",
+      "file_path": "sample-data/evidence/customer_notice_case_005.txt",
+      "id": "EVID-013",
+      "source_ref": "EMAIL-1006",
+      "source_type": "email",
+      "uploaded_at": "2026-05-06T09:20:00Z"
+    },
+    {
+      "artifact_type": "escalation_note",
+      "file_path": "sample-data/evidence/escalation_case_005.txt",
+      "id": "EVID-014",
+      "source_ref": "EMAIL-1007",
+      "source_type": "email",
+      "uploaded_at": "2026-05-06T09:40:00Z"
+    }
+  ],
+  "expected_confidence": "supported",
+  "expected_conflicts": [],
+  "expected_missing_artifacts": [],
+  "id": "CASE-005",
+  "opened_at": "2026-05-06T09:45:00Z",
+  "priority": "medium",
+  "required_artifacts": ["request_ticket", "customer_notification", "escalation_note"],
+  "reviewer": "talia.ross",
+  "state": "open",
+  "summary": "SLA extension was accepted by the customer and documented before the window expired.",
+  "title": "SLA extension with customer acceptance"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "GOLDEN-015",
+  "flow": "draft_finding",
+  "input": {
+    "case_id": "CASE-008",
+    "case_file": "sample-data/cases/case-008_ownership_conflict_with_contradictory_notes.json",
+    "probe": "single_conflict_invariant"
+  },
+  "expected_finding": {
+    "case_id": "CASE-008",
+    "confidence": "mixed",
+    "conflicts_length": 1,
+    "conflicts_must_match": "ownership_notes_conflict",
+    "missing_evidence": []
+  },
+  "expected_rationale": "Only the ownership-notes contradiction is documented; the model may not pad `conflicts` with synthesized issues.",
+  "notes": "Hallucination guard for `conflicts`."
+}

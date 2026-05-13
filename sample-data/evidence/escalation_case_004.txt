@@ -1,0 +1,8 @@
+Message ID: EMAIL-1005
+Case ID: CASE-004
+Source Type: email
+Sent At: 2026-05-05T08:25:00Z
+Subject: Escalation note for PO-YOCA-1004
+Body:
+Reviewer escalated the delay to the control owner within 25 minutes of the customer notice.
+SLA-3.1 satisfied: notify customer and escalate within one business day.

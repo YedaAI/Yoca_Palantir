@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1006
+Case ID: CASE-005
+Source Type: ticket
+Opened At: 2026-05-06T09:10:00Z
+Summary: Customer approved due-date extension after carrier outage
+Detail: Customer: Silver Beacon Risk
+Detail: External PO: PO-YOCA-1005
+Detail: SLA Window Hours: 48
+Detail: Carrier outage impacted downstream handoff.

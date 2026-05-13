@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1011
+Case ID: CASE-010
+Source Type: ticket
+Opened At: 2026-05-10T07:45:00Z
+Summary: Ownership mismatch with no manager signoff attached
+Detail: Customer: Bright Forge Claims
+Detail: External PO: PO-YOCA-1010
+Detail: System A owner: noah.singh
+Detail: System B owner: talia.ross

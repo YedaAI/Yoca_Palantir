@@ -1,0 +1,10 @@
+Document ID: PDF-1001
+Case ID: CASE-001
+Source Type: pdf-stub
+Captured At: 2026-04-29T17:40:00Z
+Title: Executed renewal summary
+Extracted Text:
+Customer: North Harbor Mutual
+Signer: Mia Clarke, Finance Reviewer
+Effective Date: 2026-05-01
+Total Contract Value USD: 48500

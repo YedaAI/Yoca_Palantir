@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" aria-label="Yoca mark">
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="#F4EFE6" stroke="#17324B" stroke-width="8"/>
+  <path d="M34 42H58" fill="none" stroke="#17324B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M34 64H54" fill="none" stroke="#17324B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M34 86H48" fill="none" stroke="#17324B" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="66" cy="64" r="9" fill="#2F7D62"/>
+  <path d="M78 69L88 79L101 58" fill="none" stroke="#DD6E42" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

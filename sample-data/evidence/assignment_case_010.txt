@@ -1,0 +1,8 @@
+Message ID: EMAIL-1014
+Case ID: CASE-010
+Source Type: email
+Sent At: 2026-05-10T08:00:00Z
+Subject: Assignment note for PO-YOCA-1010
+Body:
+Analyst handoff note suggests talia.ross should take ownership.
+No reviewer signoff was attached before the queue reopened.

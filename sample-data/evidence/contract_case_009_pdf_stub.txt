@@ -1,0 +1,10 @@
+Document ID: PDF-1009
+Case ID: CASE-009
+Source Type: pdf-stub
+Captured At: 2026-05-09T11:45:00Z
+Title: Executed renewal with delivery checkpoint
+Extracted Text:
+Customer: Lattice Harbor Mutual
+Signer: Irene Walsh, Finance Director
+Effective Date: 2026-05-10
+Delivery Milestone: 2026-05-14

@@ -1,0 +1,9 @@
+Ticket ID: TICKET-1003
+Case ID: CASE-003
+Source Type: ticket
+Opened At: 2026-05-02T08:35:00Z
+Summary: Approve fraud-triage tooling expansion
+Detail: Customer: Summit Ledger Health
+Detail: External PO: PO-YOCA-1003
+Detail: Requested Amount USD: 73000
+Detail: Requester: eli.stone

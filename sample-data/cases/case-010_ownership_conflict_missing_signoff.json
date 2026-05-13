@@ -1,0 +1,33 @@
+{
+  "business_event_refs": ["PO-YOCA-1010", "ORD-A-000010", "ORD-B-000010"],
+  "control_requirement_id": "CTRL-ASSIGN-001",
+  "evidence_documents": [
+    {
+      "artifact_type": "request_ticket",
+      "file_path": "sample-data/evidence/ticket_case_010.txt",
+      "id": "EVID-026",
+      "source_ref": "TICKET-1011",
+      "source_type": "ticket",
+      "uploaded_at": "2026-05-10T07:45:00Z"
+    },
+    {
+      "artifact_type": "assignment_note",
+      "file_path": "sample-data/evidence/assignment_case_010.txt",
+      "id": "EVID-027",
+      "source_ref": "EMAIL-1014",
+      "source_type": "email",
+      "uploaded_at": "2026-05-10T08:00:00Z"
+    }
+  ],
+  "expected_confidence": "insufficient evidence",
+  "expected_conflicts": [],
+  "expected_missing_artifacts": ["manager_signoff"],
+  "id": "CASE-010",
+  "opened_at": "2026-05-10T08:10:00Z",
+  "priority": "medium",
+  "required_artifacts": ["request_ticket", "assignment_note", "manager_signoff"],
+  "reviewer": "maya.fernandez",
+  "state": "open",
+  "summary": "Ownership reassignment has a note but no reviewer signoff, so the evidence pack is incomplete.",
+  "title": "Ownership conflict missing signoff"
+}

@@ -6,11 +6,13 @@
 [![Evals](https://img.shields.io/badge/injection%20boundary-6%2F6-success)](./evals/prompt_injection)
 [![Built on Palantir Foundry](https://img.shields.io/badge/built%20on-Palantir%20Foundry-0066cc)](https://www.palantir.com/docs/foundry/aip/overview)
 
-[Visit Yeda AI](https://www.yeda-ai.com) · [Contact us](https://www.yeda-ai.com/contact) · [Watch the short walkthrough video](./media/demo.webm) · [Build this on Foundry — talk to Yeda](https://www.yeda-ai.com/contact)
+[Visit Yeda AI](https://www.yeda-ai.com) · [Contact us](https://www.yeda-ai.com/contact) · [Watch walkthrough (MP4)](./media/demo.mp4) · [WebM](./media/demo.webm) · [GIF](./media/demo.gif) · [Build this on Foundry — talk to Yeda](https://www.yeda-ai.com/contact)
 
 **Yoca gathers evidence, cites policy, flags missing artifacts, and only publishes an attestation after a human reviewer signs off.**
 
-![Yoca hero](./media/demo.gif)
+[![Yoca walkthrough preview](./media/frames/01-home.png)](./media/demo.mp4)
+
+Click the preview to open the full-resolution walkthrough video.
 
 Need the production version with tuned prompts, larger evals, tenant connectors, and deployment support? [Talk to Yeda](https://www.yeda-ai.com/contact).
 
@@ -30,7 +32,7 @@ Need the production version with tuned prompts, larger evals, tenant connectors,
 
 ## Product snapshots
 
-Prefer a lighter-weight animated walkthrough first? [Open the walkthrough GIF](./media/demo.gif).
+Prefer the motion walkthrough? [Open the MP4](./media/demo.mp4), [WebM](./media/demo.webm), or [GIF](./media/demo.gif).
 
 **Overview**
 
